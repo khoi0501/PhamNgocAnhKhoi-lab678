@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Đổi đơn vị đo chiều dài</string>
+    <string name="hint_input_value">Nhập giá trị</string>
+    <string name="label_equivalent_to">Tương đương với</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">phamngocanhkhoilab7bai3</string>
+    <string name="choose_color_title">ChooseColor</string>
+    <string name="preview_label">Xem trước</string>
+    <string name="rgb_label">RGB</string>
+    <string name="cmy_label">CMY</string>
+    <string name="red_label">R =</string>
+    <string name="green_label">G =</string>
+    <string name="blue_label">B =</string>
+</resources>
